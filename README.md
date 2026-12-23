@@ -16,6 +16,7 @@ while learning Data Structures and Algorithms.
 | ------- | ------- |
 | [0084-largest-rectangle-in-histogram](https://github.com/Swostimohanty/DSA/tree/main/0084-largest-rectangle-in-histogram/) | Hard |
 | [0503-next-greater-element-ii](https://github.com/Swostimohanty/DSA/tree/main/0503-next-greater-element-ii/) | Medium |
+| [1823-find-the-winner-of-the-circular-game](https://github.com/Swostimohanty/DSA/tree/main/1823-find-the-winner-of-the-circular-game/) | Medium |
 | [1944-number-of-visible-people-in-a-queue](https://github.com/Swostimohanty/DSA/tree/main/1944-number-of-visible-people-in-a-queue/) | Hard |
 ## Stack
 | Problem Name | Difficulty |
@@ -33,4 +34,20 @@ while learning Data Structures and Algorithms.
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0084-largest-rectangle-in-histogram](https://github.com/Swostimohanty/DSA/tree/main/0084-largest-rectangle-in-histogram/) | Hard |
+## Math
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1823-find-the-winner-of-the-circular-game](https://github.com/Swostimohanty/DSA/tree/main/1823-find-the-winner-of-the-circular-game/) | Medium |
+## Recursion
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1823-find-the-winner-of-the-circular-game](https://github.com/Swostimohanty/DSA/tree/main/1823-find-the-winner-of-the-circular-game/) | Medium |
+## Queue
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1823-find-the-winner-of-the-circular-game](https://github.com/Swostimohanty/DSA/tree/main/1823-find-the-winner-of-the-circular-game/) | Medium |
+## Simulation
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1823-find-the-winner-of-the-circular-game](https://github.com/Swostimohanty/DSA/tree/main/1823-find-the-winner-of-the-circular-game/) | Medium |
 <!---LeetCode Topics End-->
