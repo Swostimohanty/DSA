@@ -45,3 +45,27 @@ Hence all students are able to eat.
 	<li><code>sandwiches[i]</code> is <code>0</code> or <code>1</code>.</li>
 	<li><code>students[i]</code> is <code>0</code> or <code>1</code>.</li>
 </ul>
+## Approach: Queue + Stack
+
+### Why Queue + Stack?
+- **Queue:** Students are served in FIFO order, so we use a queue.
+- **Stack:** Sandwiches are served from the top, so we use a stack.
+
+### Why `count`?
+
+We use `count` to detect when no student in the queue wants the current top sandwich.
+
+**Example:**
+
+Queue: `[1, 1, 0]`  
+Top sandwich: `0`
+
+- Student 1 doesn't want it → move to back, `count = 1`.
+- Student 1 doesn't want it → move to back, `count = 2`.
+- Student 0 wants it → take sandwich, reset `count = 0`.
+
+If `count == q.size()`, every remaining student has been checked once and nobody wants the top sandwich, so we stop the loop.
+
+### Complexity Analysis
+- **Time:** O(n²) – In the worst case, students may need multiple rotations.
+- **Space:** O(n) – For storing students in the queue and sandwiches in the stack.
