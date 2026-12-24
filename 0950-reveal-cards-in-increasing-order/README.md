@@ -48,3 +48,62 @@ Since all the cards revealed are in increasing order, the answer is correct.
 	<li><code>1 &lt;= deck[i] &lt;= 10<sup>6</sup></code></li>
 	<li>All the values of <code>deck</code> are <strong>unique</strong>.</li>
 </ul>
+# Learning
+
+## 1. My Approach – Reverse Simulation
+
+Initially, I tried to solve the problem using a queue and mathematical calculations to determine the positions of the cards.
+
+However, calculating positions using queue sizes and midpoints made the solution unnecessarily complicated.
+
+Then I realized that instead of simulating the process forward, I could reconstruct the original deck by simulating the operations **in reverse**.
+
+### Key Observation
+
+Original operations:
+1. Remove the front element (reveal the card).
+2. Move the next front element to the back.
+
+Reverse operations:
+1. Move the back element to the front.
+2. Insert the previously revealed card at the front.
+
+Since we have to reveal cards in increasing order, we first sort the array.
+
+## 2. Mistakes I Made
+
+### Mistake 1: Overcomplicating the forward simulation
+
+Initially, I tried to calculate positions using queue sizes, midpoints and mathematical conditions.
+
+**Learning:** Sometimes changing the direction of simulation makes a problem much easier.
+
+### Mistake 2: Incorrect order of reverse operations
+
+Reverse operations must be performed in the opposite order of the original operations.
+
+### Mistake 3: Vector size misunderstanding
+
+I used:
+
+```cpp
+deck.pop_back();
+```
+
+to remove elements from the sorted deck.
+
+Later, I tried accessing the original `n` positions using:
+
+```cpp
+deck[i] = dq.front();
+```
+
+This caused an out-of-bounds access because `pop_back()` decreases the vector's size.
+
+**Correction:** Use a separate answer vector and insert elements using `push_back()`.
+
+## 3. Time and Space Complexity
+
+**Space Complexity:** O(n) auxiliary space for the deque and answer vector.
+
+**Problem solved through: Reverse Simulation + Deque.**
