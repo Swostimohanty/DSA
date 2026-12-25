@@ -16,6 +16,7 @@ while learning Data Structures and Algorithms.
 | ------- | ------- |
 | [0084-largest-rectangle-in-histogram](https://github.com/Swostimohanty/DSA/tree/main/0084-largest-rectangle-in-histogram/) | Hard |
 | [0503-next-greater-element-ii](https://github.com/Swostimohanty/DSA/tree/main/0503-next-greater-element-ii/) | Medium |
+| [0950-reveal-cards-in-increasing-order](https://github.com/Swostimohanty/DSA/tree/main/0950-reveal-cards-in-increasing-order/) | Medium |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/Swostimohanty/DSA/tree/main/1700-number-of-students-unable-to-eat-lunch/) | Easy |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/Swostimohanty/DSA/tree/main/1823-find-the-winner-of-the-circular-game/) | Medium |
 | [1944-number-of-visible-people-in-a-queue](https://github.com/Swostimohanty/DSA/tree/main/1944-number-of-visible-people-in-a-queue/) | Hard |
@@ -47,11 +48,17 @@ while learning Data Structures and Algorithms.
 ## Queue
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0950-reveal-cards-in-increasing-order](https://github.com/Swostimohanty/DSA/tree/main/0950-reveal-cards-in-increasing-order/) | Medium |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/Swostimohanty/DSA/tree/main/1700-number-of-students-unable-to-eat-lunch/) | Easy |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/Swostimohanty/DSA/tree/main/1823-find-the-winner-of-the-circular-game/) | Medium |
 ## Simulation
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0950-reveal-cards-in-increasing-order](https://github.com/Swostimohanty/DSA/tree/main/0950-reveal-cards-in-increasing-order/) | Medium |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/Swostimohanty/DSA/tree/main/1700-number-of-students-unable-to-eat-lunch/) | Easy |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/Swostimohanty/DSA/tree/main/1823-find-the-winner-of-the-circular-game/) | Medium |
+## Sorting
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0950-reveal-cards-in-increasing-order](https://github.com/Swostimohanty/DSA/tree/main/0950-reveal-cards-in-increasing-order/) | Medium |
 <!---LeetCode Topics End-->
