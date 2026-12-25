@@ -107,3 +107,17 @@ This caused an out-of-bounds access because `pop_back()` decreases the vector's 
 **Space Complexity:** O(n) auxiliary space for the deque and answer vector.
 
 **Problem solved through: Reverse Simulation + Deque.**
+# Method 2: Finding the position first
+## Approach:
+steps:
+1. Sort the cards in increasing order.
+2. Create a queue containing indices.
+3. Simulate the question's operations on these indices:
+   - Remove the front index and store it.
+   - Move the next index to the back.
+4. We get the reveal order of positions.
+5. Put the sorted cards into these positions.
+### Why?
+Instead of rearranging actual cards repeatedly, we first calculate which position will be revealed first, second, third, etc.
+
+Then we place the smallest card at the first revealed position, the second-smallest at the second revealed position, and so on.
