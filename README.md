@@ -24,6 +24,7 @@ while learning Data Structures and Algorithms.
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0084-largest-rectangle-in-histogram](https://github.com/Swostimohanty/DSA/tree/main/0084-largest-rectangle-in-histogram/) | Hard |
+| [0144-binary-tree-preorder-traversal](https://github.com/Swostimohanty/DSA/tree/main/0144-binary-tree-preorder-traversal/) | Easy |
 | [0503-next-greater-element-ii](https://github.com/Swostimohanty/DSA/tree/main/0503-next-greater-element-ii/) | Medium |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/Swostimohanty/DSA/tree/main/1700-number-of-students-unable-to-eat-lunch/) | Easy |
 | [1944-number-of-visible-people-in-a-queue](https://github.com/Swostimohanty/DSA/tree/main/1944-number-of-visible-people-in-a-queue/) | Hard |
@@ -61,4 +62,16 @@ while learning Data Structures and Algorithms.
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0950-reveal-cards-in-increasing-order](https://github.com/Swostimohanty/DSA/tree/main/0950-reveal-cards-in-increasing-order/) | Medium |
+## Tree
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0144-binary-tree-preorder-traversal](https://github.com/Swostimohanty/DSA/tree/main/0144-binary-tree-preorder-traversal/) | Easy |
+## Depth-First Search
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0144-binary-tree-preorder-traversal](https://github.com/Swostimohanty/DSA/tree/main/0144-binary-tree-preorder-traversal/) | Easy |
+## Binary Tree
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0144-binary-tree-preorder-traversal](https://github.com/Swostimohanty/DSA/tree/main/0144-binary-tree-preorder-traversal/) | Easy |
 <!---LeetCode Topics End-->
